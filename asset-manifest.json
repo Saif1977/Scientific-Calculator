@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Scientific-Calculator/static/css/main.9801460d.css",
+    "main.js": "/Scientific-Calculator/static/js/main.dd29e251.js",
+    "static/js/453.00bd6890.chunk.js": "/Scientific-Calculator/static/js/453.00bd6890.chunk.js",
+    "index.html": "/Scientific-Calculator/index.html",
+    "main.9801460d.css.map": "/Scientific-Calculator/static/css/main.9801460d.css.map",
+    "main.dd29e251.js.map": "/Scientific-Calculator/static/js/main.dd29e251.js.map",
+    "453.00bd6890.chunk.js.map": "/Scientific-Calculator/static/js/453.00bd6890.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9801460d.css",
+    "static/js/main.dd29e251.js"
+  ]
+}
